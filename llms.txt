@@ -46,7 +46,7 @@
 - [公司新闻](https://shanfudianzi.github.io/news_company.html)
 - [行业资讯](https://shanfudianzi.github.io/news_industry.html)
 
-## 在售二手仪器（产品页 44）
+## 在售二手仪器（产品页 46）
 - [AB SCIEX QTRAP 6500+ 三重四极杆-线性离子阱液质联用仪（二手现货）](https://shanfudianzi.github.io/products/used-202608-sciex-qtrap-6500-plus-lcmsms.html) : 2026 年 8 月到货，SCIEX QTRAP 6500+ 液质联用仪，二手现货，MRM 高灵敏定量与离子阱定性兼顾。
 - [二手液相色谱仪](https://shanfudianzi.github.io/products/used_hplc.html) : 二元/四元泵、自动进样、柱温箱成套配置，状态良好。
 - [二手气相色谱仪](https://shanfudianzi.github.io/products/used_gc.html) : FID/ECD/FPD 多检测器，配毛细管进样系统。
@@ -91,6 +91,8 @@
 - [Waters SQ Detector 2（SQD2）单四极杆质谱检测器（二手供应）](https://shanfudianzi.github.io/products/used-202611-waters-sqd2-msd.html) : Waters SQ Detector 2（SQD2）单四极杆质谱检测器，宽质量范围、通用离子源架构，二手供应成色良好。
 - [思拓凡 Cytiva Biacore 8K 表面等离子共振 SPR 分子相互作用分析系统（二手供应）](https://shanfudianzi.github.io/products/used-202611-cytiva-biacore-8k-spr.html) : 思拓凡 Cytiva Biacore 8K 高通量无标记 SPR 分子相互作用分析系统，二手供应。
 - [思拓凡 Cytiva Biacore T200 表面等离子共振 SPR 分子相互作用分析系统（二手供应）](https://shanfudianzi.github.io/products/used-202611-cytiva-biacore-t200.html) : 思拓凡 Cytiva Biacore T200 高精度 SPR 分子相互作用分析系统，4 流通池免标记实时检测，二手供应。
+- [AB Sciex Qtrap 6500 三重四极杆液质联用仪（二手供应）](https://shanfudianzi.github.io/products/used-202612-ab-sciex-qtrap-6500.html) : AB Sciex Qtrap 6500 三重四极杆-线性离子阱液质联用仪，MRM 定量与离子阱定性兼顾，二手供应。
+- [AB Sciex Qtrap 5500 三重四极杆液质联用仪（二手供应）](https://shanfudianzi.github.io/products/used-202612-ab-sciex-qtrap-5500.html) : AB Sciex Qtrap 5500 三重四极杆-线性离子阱液质联用仪，MRM 高灵敏定量兼顾离子阱定性，二手供应。
 
 ## 文章（公司新闻 15 / 行业资讯 6）
 - [上海善福十二周年：累计服务客户突破 500 家](https://shanfudianzi.github.io/news/c-12th-anniversary.html) : 上海善福电子科技有限公司迎来十二周年里程碑：深耕二手分析仪器领域，累计服务第三方检测与高校科研客户突破 500 家，业务覆盖销售、租赁、维修、回收与实验室搬迁。
