@@ -46,7 +46,7 @@
 - [公司新闻](https://shanfudianzi.github.io/news_company.html)
 - [行业资讯](https://shanfudianzi.github.io/news_industry.html)
 
-## 在售二手仪器（产品页 49）
+## 在售二手仪器（产品页 51）
 - [AB SCIEX QTRAP 6500+ 三重四极杆-线性离子阱液质联用仪（二手现货）](https://shanfudianzi.github.io/products/used-202608-sciex-qtrap-6500-plus-lcmsms.html) : 2026 年 8 月到货，SCIEX QTRAP 6500+ 液质联用仪，二手现货，MRM 高灵敏定量与离子阱定性兼顾。
 - [二手液相色谱仪](https://shanfudianzi.github.io/products/used_hplc.html) : 二元/四元泵、自动进样、柱温箱成套配置，状态良好。
 - [二手气相色谱仪](https://shanfudianzi.github.io/products/used_gc.html) : FID/ECD/FPD 多检测器，配毛细管进样系统。
@@ -96,6 +96,8 @@
 - [AB Sciex Triple Quad 6500 三重四极杆液质联用仪（二手供应）](https://shanfudianzi.github.io/products/used-202612-ab-sciex-triple-quad-6500.html) : AB Sciex Triple Quad 6500 三重四极杆液质联用仪，MRM 高灵敏定量，二手供应。
 - [SCIEX Triple Quad 4500 三重四极杆液质联用仪（二手供应）](https://shanfudianzi.github.io/products/used-202612-sciex-triple-quad-4500.html) : SCIEX Triple Quad 4500 三重四极杆液质联用仪，MRM 靶向定量，机身紧凑，二手供应。
 - [SCIEX Triple Quad 6500+ 三重四极杆液质联用仪（二手供应）](https://shanfudianzi.github.io/products/used-202612-sciex-triple-quad-6500-plus.html) : SCIEX Triple Quad 6500+ 三重四极杆液质联用仪，MRM 高灵敏定量，可配 SelexION+ 模块，二手供应。
+- [Waters ACQUITY UPLC I-Class PLUS 液相色谱系统（二手供应）](https://shanfudianzi.github.io/products/used-202612-waters-acquity-uplc-i-class-plus.html) : Waters ACQUITY UPLC I-Class PLUS 超高效液相色谱系统，快速高分离，二手供应。
+- [Waters ACQUITY UPLC H-Class PLUS 液相色谱系统（二手供应）](https://shanfudianzi.github.io/products/used-202612-waters-acquity-uplc-h-class-plus.html) : Waters ACQUITY UPLC H-Class PLUS 液相色谱系统，四元梯度、快速分离，二手供应。
 
 ## 文章（公司新闻 15 / 行业资讯 6）
 - [上海善福十二周年：累计服务客户突破 500 家](https://shanfudianzi.github.io/news/c-12th-anniversary.html) : 上海善福电子科技有限公司迎来十二周年里程碑：深耕二手分析仪器领域，累计服务第三方检测与高校科研客户突破 500 家，业务覆盖销售、租赁、维修、回收与实验室搬迁。

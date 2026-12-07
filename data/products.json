@@ -684,5 +684,33 @@
     "intro": "上海善福电子科技有限公司供应二手 SCIEX（AB SCIEX）Triple Quad 6500+ 三重四极杆液质联用仪。该机专注 MRM 靶向定量，灵敏度高、线性动态范围宽；图示为装有 SCIEX SelexION+ 模块的质谱仪。适用于农兽药残留、生物样本与环境痕量分析，整机经检测，成色良好，可提供检测报告、安装调试与操作培训。",
     "dateCreated": "2026-12-04T00:00:00+08:00",
     "dateModified": "2026-12-04T10:38:01+08:00"
+  },
+  {
+    "slug": "used-202612-waters-acquity-uplc-i-class-plus",
+    "img": "used-waters-acquity-uplc-i-class-plus.jpg",
+    "title": "Waters ACQUITY UPLC I-Class PLUS 液相色谱系统（二手供应）",
+    "cat": "液相色谱 HPLC",
+    "tagline": "Waters ACQUITY UPLC I-Class PLUS 超高效液相色谱系统，快速高分离，二手供应。",
+    "brand": "Waters",
+    "rec": 1,
+    "seq": 44,
+    "added": "2026-12-07",
+    "intro": "上海善福电子科技有限公司供应二手 Waters ACQUITY UPLC I-Class PLUS 液相色谱系统。ACQUITY UPLC I-Class 样品管理器 FTN、二元溶剂管理器等模块，可搭配 Waters SQ Detector 2 质谱检测器，按项目需要组成液质联用平台。本页为 I-Class PLUS 液相系统，适用于制药分析、食品安全与环境检测；整机经检测，成色良好，可提供检测报告、安装调试与操作培训。",
+    "dateCreated": "2026-12-07T00:00:00+08:00",
+    "dateModified": "2026-12-07T14:36:56+08:00"
+  },
+  {
+    "slug": "used-202612-waters-acquity-uplc-h-class-plus",
+    "img": "used-waters-acquity-uplc-h-class-plus.jpg",
+    "title": "Waters ACQUITY UPLC H-Class PLUS 液相色谱系统（二手供应）",
+    "cat": "液相色谱 HPLC",
+    "tagline": "Waters ACQUITY UPLC H-Class PLUS 液相色谱系统，四元梯度、快速分离，二手供应。",
+    "brand": "Waters",
+    "rec": 1,
+    "seq": 45,
+    "added": "2026-12-07",
+    "intro": "上海善福电子科技有限公司供应二手 Waters ACQUITY UPLC H-Class PLUS 液相色谱系统。含 Sample Manager FTN-H （样品管理器）与 Quaternary Solvent Manager（QSM 四元溶剂管理器）等模块。适用于制药分析、食品安全与环境检测，整机经检测，成色良好，可提供检测报告、安装调试与操作培训。",
+    "dateCreated": "2026-12-07T00:00:00+08:00",
+    "dateModified": "2026-12-07T14:42:53+08:00"
   }
 ]
