@@ -1,5 +1,5 @@
 # 上海善福电子科技有限公司 网站地图
-# 生成时间：2026-12-10
+# 生成时间：2026-12-14
 https://shanfudianzi.github.io/index.html
 https://shanfudianzi.github.io/services.html
 https://shanfudianzi.github.io/service_leasing.html
@@ -89,3 +89,5 @@ https://shanfudianzi.github.io/products/used-202612-waters-acquity-uplc-i-class-
 https://shanfudianzi.github.io/products/used-202612-waters-acquity-uplc-h-class-plus.html
 https://shanfudianzi.github.io/products/used-202612-thermo-q-exactive-plus-u3000-lcms.html
 https://shanfudianzi.github.io/products/used-202612-thermo-nicolet-is10-ftir.html
+https://shanfudianzi.github.io/products/used-202612-ab-sciex-tripletof-5600.html
+https://shanfudianzi.github.io/products/used-202612-ab-sciex-tripletof-6600.html
