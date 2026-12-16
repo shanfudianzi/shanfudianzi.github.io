@@ -768,5 +768,47 @@
     "intro": "上海善福电子科技有限公司二手供应 AB Sciex TripleTOF 6600 四极杆-飞行时间高分辨液质联用仪。适用于蛋白质组学、代谢组学、制药分析与食品安全筛查。可按检测项目搭配液相色谱系统，经检测，成色良好，可提供检测报告、安装调试与操作培训。",
     "dateCreated": "2026-12-14T00:00:00+08:00",
     "dateModified": "2026-12-14T15:47:51+08:00"
+  },
+  {
+    "slug": "used-202612-ab-sciex-api-4000-lcms",
+    "img": "used-ab-sciex-api-4000-lcms.jpg",
+    "title": "AB Sciex API 4000 三重四极杆质谱仪（二手供应）",
+    "cat": "液质联用 LCMS",
+    "tagline": "AB Sciex API 4000 三重四极杆质谱仪，MRM 高灵敏定量，二手供应。",
+    "brand": "AB SCIEX",
+    "rec": 1,
+    "seq": 50,
+    "added": "2026-12-16",
+    "intro": "上海善福电子科技有限公司供应二手 AB Sciex API 4000 三重四极杆质谱仪。MRM 靶向定量，灵敏度高、定量稳定，适用于农兽药残留、食品安全与环境痕量分析。可按检测项目搭配液相色谱系统，经检测，成色良好，可提供检测报告、安装调试与操作培训。",
+    "dateCreated": "2026-12-16T00:00:00+08:00",
+    "dateModified": "2026-12-16T10:43:46+08:00"
+  },
+  {
+    "slug": "used-202612-ab-sciex-api-5000-lcms",
+    "img": "used-ab-sciex-api-5000-lcms.jpg",
+    "title": "AB Sciex API 5000 三重四极杆质谱仪（二手供应）",
+    "cat": "液质联用 LCMS",
+    "tagline": "AB Sciex API 5000 三重四极杆质谱仪，MRM 高灵敏定量，可配工作站，二手供应。",
+    "brand": "AB SCIEX",
+    "rec": 1,
+    "seq": 51,
+    "added": "2026-12-16",
+    "intro": "上海善福电子科技有限公司供应二手 AB Sciex API 5000 LC/MS/MS System 三重四极杆质谱仪，可配工作站；MRM 靶向定量，灵敏度高，适用于农兽药残留、食品安全与环境痕量分析。可按检测项目搭配液相色谱系统，经检测，成色良好，可提供检测报告、安装调试与操作培训。",
+    "dateCreated": "2026-12-16T00:00:00+08:00",
+    "dateModified": "2026-12-16T10:48:07+08:00"
+  },
+  {
+    "slug": "used-202612-ab-sciex-api-5000-nexera-xr-lcmsms",
+    "img": "used-ab-sciex-api-5000-nexera-xr-lcmsms.jpg",
+    "title": "AB Sciex API 5000 串联 Shimadzu Nexera XR LC-20A 液质联用系统（二手供应）",
+    "cat": "液质联用 LCMS",
+    "tagline": "AB Sciex API 5000 质谱串联 Shimadzu Nexera XR LC-20A 液相，成套液质联用系统，二手供应。",
+    "brand": "AB SCIEX / Shimadzu",
+    "rec": 1,
+    "seq": 52,
+    "added": "2026-12-16",
+    "intro": "上海善福电子科技有限公司供应二手 AB Sciex API 5000 三重四极杆质谱仪串联 Shimadzu Nexera XR LC-20A 液相色谱系统的成套液质联用系统。应用于 MRM 靶向定量，适用于农兽药残留、食品安全与环境痕量分析；经检测，成色良好，可提供检测报告、安装调试与操作培训。",
+    "dateCreated": "2026-12-16T00:00:00+08:00",
+    "dateModified": "2026-12-16T11:00:17+08:00"
   }
 ]
