@@ -1,5 +1,5 @@
 # 上海善福电子科技有限公司 网站地图
-# 生成时间：2026-12-18
+# 生成时间：2026-12-22
 https://shanfudianzi.github.io/index.html
 https://shanfudianzi.github.io/services.html
 https://shanfudianzi.github.io/service_leasing.html
@@ -96,3 +96,4 @@ https://shanfudianzi.github.io/products/used-202612-ab-sciex-api-5000-lcms.html
 https://shanfudianzi.github.io/products/used-202612-ab-sciex-api-5000-nexera-xr-lcmsms.html
 https://shanfudianzi.github.io/products/used-202612-shimadzu-irprestige-21-ftir.html
 https://shanfudianzi.github.io/products/used-202612-shimadzu-irtracer-100-ftir.html
+https://shanfudianzi.github.io/news/c-2027-newyear-holiday-notice.html
